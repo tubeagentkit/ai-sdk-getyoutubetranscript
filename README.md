@@ -10,7 +10,7 @@ The API fetches transcripts on its own servers, so the tools work on Vercel, oth
 npm install @tubeagentkit/ai-sdk ai zod
 ```
 
-Get an API key at [getyoutubetranscript.com/dashboard](https://getyoutubetranscript.com/dashboard) (free tier included) and set it:
+Get an API key at [getyoutubetranscript.com/dashboard](https://getyoutubetranscript.com/dashboard) (see [pricing](https://getyoutubetranscript.com/pricing) for plans and credits) and set it:
 
 ```bash
 GETYOUTUBETRANSCRIPT_API_KEY=sk_live_...
