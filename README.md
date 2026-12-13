@@ -23,7 +23,7 @@ import { generateText, isStepCount } from 'ai';
 import { youtubeTranscript } from '@tubeagentkit/ai-sdk';
 
 const { text } = await generateText({
-  model: 'openai/gpt-5-mini',
+  model: 'openai/gpt-6-luna',
   prompt: 'Summarize https://youtu.be/jNQXAC9IVRw with timestamps for each key point.',
   tools: {
     youtubeTranscript: youtubeTranscript(),
@@ -40,7 +40,7 @@ All three tools at once:
 import { getYouTubeTranscriptTools } from '@tubeagentkit/ai-sdk';
 
 const result = await generateText({
-  model: 'openai/gpt-5-mini',
+  model: 'openai/gpt-6-luna',
   prompt: 'Find a recent talk about vector databases and summarize it.',
   tools: getYouTubeTranscriptTools(),
   stopWhen: isStepCount(5),
@@ -69,7 +69,7 @@ import { getYouTubeTranscriptTools } from '@tubeagentkit/ai-sdk';
 export const videoAgent = new Agent({
   name: 'video-researcher',
   instructions: 'You summarize YouTube videos and cite [m:ss] timestamps.',
-  model: 'openai/gpt-5-mini',
+  model: 'openai/gpt-6-luna',
   tools: getYouTubeTranscriptTools(),
 });
 ```
