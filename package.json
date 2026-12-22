@@ -1,6 +1,6 @@
 {
   "name": "@tubeagentkit/ai-sdk",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "YouTube transcript tools for the Vercel AI SDK and Mastra: get YouTube video transcripts with timestamps, search YouTube, and list channel videos, via the GetYouTubeTranscript API.",
   "type": "module",
   "main": "./dist/index.cjs",
